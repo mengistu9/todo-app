@@ -1,0 +1,72 @@
+/* style.css */
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.container {
+    background:yellowgreen;
+    border-radius: 20px;
+    padding: 20px;
+    max-width: 500px;
+    margin: 0 auto;
+    box-shadow: 0 5px 15px gray;
+}
+
+h1 {
+    color: purple;
+    text-align: center;
+}
+
+#todoInput {
+    width: 70%;
+    height: 40px;
+    font-size: 18px;
+    padding: 10px;
+    border: 2px solid #80467d;
+    border-radius: 5px;
+}
+
+#addBtn {
+    background-color: green;
+    color: rgb(114, 130, 172);
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+#addBtn:hover {
+    background-color: darkgreen;
+}
+
+#todoList {
+    list-style: none;
+    padding: 0;
+}
+
+.todo-item {
+    background:blueviolet;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.todo-item span {
+    flex: 1;
+    margin-left: 10px;
+}
+
+.delete-btn {
+    background: red;
+    color: rgb(105, 92, 131);
+    border: none;
+    padding: 5px 10px;
+    border-radius: 3px;
+    cursor: pointer;
+}

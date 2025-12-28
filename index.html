@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- This says: "Hey computer, I'm drawing an HTML picture!" -->
+<html lang="en">
+<!-- This is our whole drawing paper -->
+
+<head>
+    <link rel="stylesheet" href="style.css">
+<!-- This is like the TOP SECRET instructions for our paper -->
+    <meta charset="UTF-8">
+    <!-- Secret code so our letters look right -->
+    
+    <title>My Todo List</title>
+    <!-- This is the name on our drawing -->
+</head>
+
+<body>
+<!-- This is where we actually DRAW stuff people can see -->
+
+    <div class="container">
+    <!-- A big box to hold everything (like a lunchbox) -->
+    
+        <h1>My Todo List ✏️</h1>
+        <!-- Big title at the top -->
+        
+        <input type="text" id="todoInput" placeholder="What do you need to do?">
+        <!-- This is a TYPE BOX where you write tasks -->
+        <!-- "placeholder" is the ghost writing that disappears when you type -->
+        
+        <button id="addBtn">Add Task</button>
+        <!-- This is a MAGIC BUTTON that adds what you typed -->
+        
+        <ul id="todoList"></ul>
+        <!-- This is an EMPTY BUCKET where tasks will go -->
+        <!-- "ul" means "Unordered List" - like bullet points -->
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
